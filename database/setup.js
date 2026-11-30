@@ -24,9 +24,3 @@ async function setupDatabase() {
     } 
 }
 
-
-async function setInterval(() => {
-   try {
-    
-   } 
-}, interval);()
