@@ -23,3 +23,10 @@ async function setupDatabase() {
          console.error('Unable to connect to the database:', error); 
     } 
 }
+
+
+async function setInterval(() => {
+   try {
+    
+   } 
+}, interval);()
